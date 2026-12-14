@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selena — Beauty Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <a href="#" class="logo">SELENA</a>
+    <nav class="nav">
+      <a href="#about">О нас</a>
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Работы</a>
+    </nav>
+    <a href="#booking" class="btn-book">Записаться</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <span class="tag">Beauty Studio</span>
+      <h1>Твоя<br>эстетика</h1>
+      <p>Современный салон красоты в Стерлитамаке. Подчеркиваем естественность, создаем индивидуальный стиль.</p>
+    </div>
+    <div class="hero-image reveal">
+      <img src="images/1.jpeg" alt="Selena" onerror="this.style.display='none'">
+    </div>
+  </section>
+
+  <div class="line-text">
+    <marquee scrollamount="3">SELENA STUDIO — ПРЕМИАЛЬНЫЙ УХОД — КРАСОТА В ДЕТАЛЯХ — СТЕРЛИТАМАК — SELENA STUDIO — ПРЕМИАЛЬНЫЙ УХОД — КРАСОТА В ДЕТАЛЯХ —</marquee>
+  </div>
+
+  <section id="about" class="about">
+    <div class="about-image reveal">
+      <img src="images/2.jpeg" alt="О нас" onerror="this.style.display='none'">
+    </div>
+    <div class="about-text reveal">
+      <h2>Философия<br>естественности</h2>
+      <p>Мы верим, что красота не требует жертв. Наши мастера работают с твоими природными данными, используя только премиальные материалы и современные техники.</p>
+      <p>Пространство, где ты можешь расслабиться и доверить себя профессионалам.</p>
+      <div class="numbers">
+        <div><span>10+</span>лет опыта</div>
+        <div><span>4.8</span>рейтинг</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="sec-title reveal">
+      <h2>Услуги</h2>
+      <span>01 — 04</span>
+    </div>
+    <div class="service-list">
+      <div class="s-item reveal">
+        <h3>Стрижки & Укладки</h3>
+        <p>Женские, мужские. Подбор формы, уход.</p>
+        <span class="price">от 500 ₽</span>
+      </div>
+      <div class="s-item reveal">
+        <h3>Окрашивание</h3>
+        <p>AirTouch, шатуш, тонирование, кератин.</p>
+        <span class="price">от 1500 ₽</span>
+      </div>
+      <div class="s-item reveal">
+        <h3>Ногтевой сервис</h3>
+        <p>Аппаратный маникюр, педикюр, дизайн.</p>
+        <span class="price">от 900 ₽</span>
+      </div>
+      <div class="s-item reveal">
+        <h3>Брови & Ресницы</h3>
+        <p>Коррекция, окрашивание, ламинирование.</p>
+        <span class="price">от 600 ₽</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="g-grid">
+      <div class="g-img tall reveal"><img src="images/3.jpeg" alt="1" onerror="this.style.display='none'"></div>
+      <div class="g-img reveal"><img src="images/4.jpeg" alt="2" onerror="this.style.display='none'"></div>
+      <div class="g-img reveal"><img src="images/7.jpeg" alt="3" onerror="this.style.display='none'"></div>
+    </div>
+  </section>
+
+  <section id="booking" class="booking">
+    <div class="booking-inner reveal">
+      <div class="b-info">
+        <h2>Записаться</h2>
+        <p>Ул. Караная Муратова, 2<br>мкр. Солнечный</p>
+        <p class="phone">+7 (967) 733-23-32</p>
+        <p>Ежедневно с 10:00 до 21:00</p>
+      </div>
+      <form id="bookingForm" class="b-form" novalidate>
+        <input type="text" id="name" placeholder="Имя">
+        <input type="tel" id="phone" placeholder="Телефон">
+        <button type="submit">Отправить</button>
+        <p id="success"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 SELENA Beauty Studio</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
